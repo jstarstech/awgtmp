@@ -1,0 +1,11 @@
+services:
+  amneziawg:
+    image: amneziawg:latest
+    container_name: amneziawg
+    privileged: true
+    network_mode: host
+    devices:
+      - /dev/net/tun
+    restart: unless-stopped
+    volumes:
+      - ./data:/etc/amnezia/amneziawg

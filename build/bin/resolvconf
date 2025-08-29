@@ -1,0 +1,2 @@
+#!/bin/bash
+echo "resolvconf dummy script"
