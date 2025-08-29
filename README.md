@@ -2,8 +2,8 @@ https://github.com/amnezia-vpn/amneziawg-go
 https://github.com/zeozeozeo/amneziawg-client-docker
 
 ```sh
+git clone https://github.com/jstarstech/awgtmp
 docker build -t amneziawg:latest ./build
-
 docker compose up -d
 
 docker compose exec amneziawg bash
