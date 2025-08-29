@@ -1,6 +1,7 @@
 services:
   amneziawg:
     image: amneziawg:latest
+    build: ./build
     container_name: amneziawg
     privileged: true
     network_mode: host
