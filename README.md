@@ -2,7 +2,7 @@ https://github.com/amnezia-vpn/amneziawg-go
 https://github.com/zeozeozeo/amneziawg-client-docker
 
 ```sh
-docker build -t amneziawg:latest .
+docker build -t amneziawg:latest ./build
 
 docker compose up -d
 
